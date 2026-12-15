@@ -39,3 +39,9 @@ blockquote p{margin:0}
 footer{padding:2.5rem 0 3rem;text-align:center;font-size:.9rem;color:var(--cream-muted)}
 footer .links{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.4rem;margin-bottom:.8rem}
 footer a{color:var(--cream-muted)}
+.table-wrap{overflow-x:auto;margin:1.2rem 0 .6rem;border:1px solid var(--surface-line);border-radius:16px;background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:.75rem .9rem;border-bottom:1px solid var(--surface-line)}
+th{font-weight:700;color:var(--blossom);font-size:.85rem;letter-spacing:.02em}
+tr:last-child td{border-bottom:none}
+td .checked{display:block;font-size:.78rem;color:var(--cream-muted);margin-top:.25rem}
